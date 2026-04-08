@@ -1,0 +1,14 @@
+com\example\picker\repository\ImageItemRepository.class
+com\example\picker\config\WebConfig.class
+com\example\picker\service\FileOrganizeService.class
+com\example\picker\dto\InferenceRequest.class
+com\example\picker\service\PythonInferenceService$SkippedFile.class
+com\example\picker\dto\ImportRequest.class
+com\example\picker\entity\ImageItem.class
+com\example\picker\service\PythonInferenceService$InferenceResult.class
+com\example\picker\controller\InferenceController.class
+com\example\picker\dto\LabelUpdateRequest.class
+com\example\picker\service\PythonInferenceService.class
+com\example\picker\PickerApplication.class
+com\example\picker\service\ImageImportService.class
+com\example\picker\controller\ImageController.class

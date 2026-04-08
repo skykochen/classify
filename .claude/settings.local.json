@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean:*)",
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(npm -v)",
+      "Bash(java:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:8080/api/images)",
+      "Bash(curl:*)",
+      "Bash(conda activate:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from ultralytics import YOLO; print\\(' ultralytics 安装成功'\\)\")",
+      "Bash(D:/acanda/envs/pytorch/python.exe -m pip install \"numpy<2\" --force-reinstall -q)",
+      "Bash(D:/acanda/envs/pytorch/python.exe -m pip install ultralytics --upgrade -q)",
+      "Bash(D:/acanda/envs/pytorch/python.exe -c \"from ultralytics import YOLO; print\\('✓ ultralytics 安装成功'\\)\")",
+      "Bash(D:/acanda/envs/pytorch/python.exe -m pip uninstall opencv-python -y)",
+      "Bash(D:/acanda/envs/pytorch/python.exe -m pip install opencv-python-headless -q)",
+      "Bash(D:/acanda/envs/pytorch/python.exe:*)",
+      "Bash(where python:*)",
+      "Bash(mvn compile:*)"
+    ]
+  }
+}

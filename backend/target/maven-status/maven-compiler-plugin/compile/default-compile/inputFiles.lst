@@ -1,0 +1,12 @@
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\dto\LabelUpdateRequest.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\controller\ImageController.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\dto\InferenceRequest.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\service\PythonInferenceService.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\config\WebConfig.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\PickerApplication.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\service\FileOrganizeService.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\repository\ImageItemRepository.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\controller\InferenceController.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\dto\ImportRequest.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\entity\ImageItem.java
+H:\PG-tunnel\image-classify-picker\backend\src\main\java\com\example\picker\service\ImageImportService.java

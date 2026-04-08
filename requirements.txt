@@ -1,0 +1,12 @@
+# Python 推理服务依赖
+# 用于 YOLO 图像分类推理
+ultralytics>=8.0.0
+
+# 基础依赖（通常已内置，但建议明确指定）
+numpy>=1.21.0
+Pillow>=9.0.0
+
+# torch - 根据你的 CUDA 版本选择安装：
+# CPU 版本: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# CUDA 11.8: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+# CUDA 12.1: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
